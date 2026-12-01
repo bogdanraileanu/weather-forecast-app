@@ -1,0 +1,8 @@
+datetime
+fastapi
+httpx
+logging
+pydantic-settings
+pytest
+typing
+uvicorn
